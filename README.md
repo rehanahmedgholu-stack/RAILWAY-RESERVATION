@@ -1,7 +1,21 @@
-Welcome to the Python Railway Reservation System Project 2025 – your complete hands-on guide to building a real-world Python Railway Reservation System using Python and database integration.
-
-In this project-based course, you’ll master the complete development of a functional Python Railway Reservation System from the ground up. Whether you're a Python beginner or someone looking to build real applications, this course is perfect for enhancing your skills with a practical use case.
-
-We’ll begin by designing the structure of the Python Railway Reservation System, including train scheduling, seat booking, ticket cancellation, and fare calculation. You’ll also implement database support to store and manage reservation data within the Python Railway Reservation System.
-
-By the end of the course, you'll have a fully working Python Railway Reservation System project that can be used as a portfolio piece, college project, or even a foundation for commercial applications.
+Project Title: Railway Reservation System (Python, Streamlit)
+Description: Developed a web-based Railway Reservation System using Python and Streamlit to simulate real-time ticket booking, cancellation, and seat management. The application provides an interactive and user-friendly interface for passengers to check train availability and manage reservations efficiently.
+Key Features:
+User registration and login system for passengers
+Train search based on source, destination, and date
+Real-time seat availability checking
+Ticket booking and cancellation functionality
+Automatic PNR generation for each booking
+Booking history tracking for users
+Simple and responsive UI using Streamlit
+Tech Stack:
+Python
+Streamlit
+Pandas (for data handling)
+CSV/SQLite (for data storage, if used)
+Role & Responsibilities:
+Designed and developed full application logic using Python
+Built interactive UI using Streamlit framework
+Implemented booking, cancellation, and seat management logic
+Handled data storage and retrieval efficiently
+Tested application for smooth user experience
