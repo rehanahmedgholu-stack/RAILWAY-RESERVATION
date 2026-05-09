@@ -12,7 +12,7 @@ Tech Stack:
 Python
 Streamlit
 Pandas (for data handling)
-CSV/SQLite (for data storage, if used)
+CSV/SQLite (for data storage)
 Role & Responsibilities:
 Designed and developed full application logic using Python
 Built interactive UI using Streamlit framework
